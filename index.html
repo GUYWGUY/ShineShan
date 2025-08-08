@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Progressive Web App manifest and theme settings -->
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="theme-color" content="#7CC8FF" />
+    <title>ShanShine</title>
+    <!-- Base stylesheet -->
+    <link rel="stylesheet" href="./app/css/main.css" />
+  </head>
+  <body>
+    <!-- Application container; views are injected here by router.js -->
+    <div id="app"></div>
+
+    <!-- Configuration and core scripts -->
+    <script src="./app/js/config.js"></script>
+    <script src="./app/js/ui-kit.js"></script>
+    <script src="./app/js/router.js"></script>
+    <script src="./app/js/app.js"></script>
+    <!-- Views: each attaches itself to window.Views for the router -->
+    <script src="./app/views/splash.js"></script>
+    <script src="./app/views/home.js"></script>
+    <script src="./app/views/goal.js"></script>
+    <script src="./app/views/reports.js"></script>
+
+    <!-- External libraries for charts and Gantt; loaded lazily when reports view is shown -->
+    <script defer src="https://cdn.jsdelivr.net/npm/frappe-gantt@0.6.1/dist/frappe-gantt.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  </body>
+</html>

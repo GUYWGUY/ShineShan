@@ -1,0 +1,38 @@
+{
+  "name": "ShanShine",
+  "short_name": "ShanShine",
+  "description": "מעקב יעדים ומשימות עם עיצוב פסטלי ומעודד מוטיבציה",
+  "icons": [
+    {
+      "src": "./app/assets/icon_64.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    },
+    {
+      "src": "./app/assets/icon_128.png",
+      "sizes": "128x128",
+      "type": "image/png"
+    },
+    {
+      "src": "./app/assets/icon_192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./app/assets/icon_256.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    },
+    {
+      "src": "./app/assets/icon_512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F8FAFC",
+  "theme_color": "#7CC8FF",
+  "scope": "."
+}
