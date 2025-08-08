@@ -13,7 +13,7 @@
      * The URL of the published Google Apps Script Web App. Replace
      * this placeholder with your actual deployed URL when ready.
      */
-    APP_SCRIPT_URL: "",
+    APP_SCRIPT_URL: "https://script.google.com/macros/s/AKfycbwrOIaCm_FuSIlmmgMKcj39R7sMsvmZ0oobnw7axNusBMU9LCk15JLUxrUYjd1AnBKG/exec",
 
     /**
      * Domain allowed to call the backend. This must match the
